@@ -1,0 +1,19 @@
+# This repository ships source and synthetic generators only.
+*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/LICENSE
+!/SKILL.md
+!/requirements.txt
+!/agents/
+!/agents/openai.yaml
+!/references/
+!/references/*.md
+!/scripts/
+!/scripts/*.py
+!/scripts/*.c
+!/tests/
+!/tests/test_*.py
+!/assets/
+!/assets/demo.svg

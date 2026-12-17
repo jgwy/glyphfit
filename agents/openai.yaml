@@ -1,0 +1,4 @@
+interface:
+  display_name: "GlyphFit"
+  short_description: "用本地字形匹配、网格测量与模糊模拟还原截图中的文字候选"
+  default_prompt: "用 $glyphfit 分析这张截图，测量遮挡方式和字距，实际计算并比较候选，标明有歧义的字。"
